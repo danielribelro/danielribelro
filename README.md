@@ -28,7 +28,7 @@ Estudante de **Análise e Desenvolvimento de Sistemas** com formação em **Guer
 
 ### 📌 Projeto em destaque
 
-🛡️ **[Monitor de Vulnerabilidades](https://github.com/danielribeiro/vuln-monitor)**
+🛡️ **[Monitor de Vulnerabilidades]([https://github.com/danielribeiro/vuln-monitor](https://github.com/danielribelro/vuln-monitor))**
 Pipeline de dados e dashboard sobre o catálogo KEV da CISA (vulnerabilidades exploradas na prática).
 
 - Coleta automática do JSON público da CISA, todo dia, com GitHub Actions
